@@ -38,7 +38,7 @@ ethtool <interface>
 traceroute <IP>
 
 ### Check DNS 
-dig @<nameserver> <domainname>
+dig \@<nameserver> <domainname>
 
 ## Other
 ### Check IO
