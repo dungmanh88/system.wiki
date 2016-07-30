@@ -24,13 +24,20 @@ yum clean all
 tail -f /var/log/yum.log
 
 ## Network
+
+### Scan port
 nmap -n <port> -p <remote_ip>
+
+### List listening socket
 netstat -tulpn
+
+### Check interface
 ethtool <interface>
+
+### Traceroute
 traceroute <IP>
-speedtest-cli
-ping <IP>
-telnet <IP>
+
+### Check DNS 
 dig @<nameserver> <domainname>
 
 ## Other
