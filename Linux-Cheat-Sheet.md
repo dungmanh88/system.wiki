@@ -1,14 +1,14 @@
-### Package Management
-**Check missing dependencies**
+## Package Management
 
+### Check missing dependencies
 yum check dependencies
 
-**List package**
+### List package
 yum list kernel
 yum list installed  
 rpm -qa
 
-**Search package on repo**
+### Search package on repo
 yum search <package-name>
 
 ### Dep list of package
