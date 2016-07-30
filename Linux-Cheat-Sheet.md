@@ -1,5 +1,6 @@
-## Package Management
+### Package Management
 **Check missing dependencies**
+
 yum check dependencies
 
 **List package**
