@@ -72,4 +72,4 @@ iptables-restore < /tmp/iptables.rules
 `ps aux | awk '{if ($8 ~ "D") print $0}'`
 
 ### View .gz
-zcat test.example.com_access.log-* | less
+`zcat test.example.com_access.log-* | less`
