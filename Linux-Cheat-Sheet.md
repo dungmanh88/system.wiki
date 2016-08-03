@@ -42,13 +42,7 @@ rpm -qa
 ### Check DNS 
 `dig @<nameserver> <domainname>`
 
-## Other
-
-### Check IO
-```
-ioping <device>
-atop
-```
+## File system
 
 ### Check disk space
 ```
@@ -62,14 +56,35 @@ df -Th
 ### Search in a file
 `grep -r -H "text" /`
 
+### List file according to time stamp in linux
+
+`ls -Atrl`
+
+### View access time, modify time, change time of file in linux
+
+`stat <filename>`
+
+### View .gz
+`zcat test.example.com_access.log-* | less`
+
+## Process Management
+
+### Find D processes
+`ps aux | awk '{if ($8 ~ "D") print $0}'`
+
+### Find Z processes
+`ps aux | awk '{if ($8 ~ "Z") print $0}'`
+
+## Other
+
+### Check IO
+```
+ioping <device>
+atop
+```
+
 ### iptables save/restore
 ```
 iptables-save > /tmp/iptables.rules
 iptables-restore < /tmp/iptables.rules 
 ```
-
-### Find D processes
-`ps aux | awk '{if ($8 ~ "D") print $0}'`
-
-### View .gz
-`zcat test.example.com_access.log-* | less`
