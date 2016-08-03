@@ -1,8 +1,8 @@
 ### Vole status
-gluster volume status <volname>
+`gluster volume status <volname>`
 
 ### Vol type, vol options, brick list
-gluster volume info <volname>
+`gluster volume info <volname>`
 
 ### Hostname in peer list
-gluster peer status
+`gluster peer status`
