@@ -75,6 +75,14 @@ df -Th
 ### Find Z processes
 `ps aux | awk '{if ($8 ~ "Z") print $0}'`
 
+## SSH
+
+### Gen key
+`ssh-keygen`
+
+### Copy public key to server, default port 22
+`ssh-copy-id -i path/to/public_key username@IP`
+
 ## Other
 
 ### Check IO
