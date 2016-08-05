@@ -83,6 +83,9 @@ df -Th
 ### Copy public key to server, default port 22
 `ssh-copy-id -i path/to/public_key username@IP`
 
+### Test ssh
+`ssh root@IP -i path/to/private_key  echo "It works"`
+
 ## Other
 
 ### Check IO
