@@ -84,7 +84,7 @@ df -Th
 `ssh-copy-id -i path/to/public_key username@IP`
 
 ### Test ssh
-`ssh root@IP -i path/to/private_key  echo "It works"`
+`ssh username@IP -i path/to/private_key  echo "It works"`
 
 ## Other
 
