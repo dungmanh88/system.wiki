@@ -105,16 +105,24 @@ curl -XGET web
 curl -XPUT web
 ```
 
-## Other
+## IO
 
-### Check IO
-```
-ioping <device>
-atop
-```
+### Check IO latency
+`ioping <device>`
+
+### Check IOPS
+`atop`
+
+## Iptables
 
 ### iptables save/restore
 ```
 iptables-save > /tmp/iptables.rules
 iptables-restore < /tmp/iptables.rules 
 ```
+
+### Remove all iptables rules
+`iptables -F`
+
+### Show all iptables rules
+`iptables -L -n -v`
