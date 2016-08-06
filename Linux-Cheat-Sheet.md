@@ -86,6 +86,25 @@ df -Th
 ### Test ssh
 `ssh username@IP -i path/to/private_key  echo "It works"`
 
+## Date and time
+
+### Convert unix time to GMT
+`TZ=":Asia/Bangkok" date -d @1450261826`
+
+## Crawl website
+
+### Crawl only header
+`curl -I web`
+
+### Crawl web page
+`curl -v web`
+
+### Use GET method or POST method
+```
+curl -XGET web
+curl -XPUT web
+```
+
 ## Other
 
 ### Check IO
