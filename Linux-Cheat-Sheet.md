@@ -142,7 +142,9 @@ ulimit -Su
 ```
 
 ### Get limit open files and processes from process
-`cat /proc/`pidof <processname>`/limits | egrep ‘(processes|files)’`
+```
+cat /proc/`pidof <processname>`/limits | egrep '(processes|files)'
+```
 
 ### Modify limit on the fly
 ```
