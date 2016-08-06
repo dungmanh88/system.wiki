@@ -126,3 +126,26 @@ iptables-restore < /tmp/iptables.rules
 
 ### Show all iptables rules
 `iptables -L -n -v`
+
+## Tuning Linux
+
+### View limit open files of current account
+```
+ulimit -Hn
+ulimit -Sn
+```
+
+### View limit processes of current account
+```
+ulimit -Hu
+ulimit -Su
+```
+
+### Get limit open files and processes from process
+`cat /proc/`pidof <processname>`/limits | egrep ‘(processes|files)’`
+
+### Modify limit on the fly
+```
+echo -n "Max processes=20:20" > /proc/`pidof <processname>`/limits
+echo -n "Max open files=20:20" > /proc/`pidof <processname>`/limits
+```
