@@ -127,6 +127,20 @@ iptables-restore < /tmp/iptables.rules
 ### Show all iptables rules
 `iptables -L -n -v`
 
+## Environment variables
+
+### Show all variables
+`env`
+
+### Set variable
+`export variable_name=value`
+
+### Unset variable
+`unset variable_name`
+
+### Get variable
+`echo $variable_name`
+
 ## Tuning Linux
 
 ### View limit open files of current account
