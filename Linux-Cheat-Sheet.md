@@ -75,6 +75,11 @@ df -Th
 ### Find Z processes
 `ps aux | awk '{if ($8 ~ "Z") print $0}'`
 
+## Openssl tool
+
+### Generate random number
+`openssl rand -hex 10`
+
 ## SSH
 
 ### Gen key
