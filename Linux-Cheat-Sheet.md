@@ -80,6 +80,17 @@ df -Th
 ### Generate random number
 `openssl rand -hex 10`
 
+## Service Management
+
+### Autostart service
+`chkconfig iptables on`
+
+### Autostop service
+`chkconfig iptables off`
+
+### View state service
+`chkconfig --list | grep iptables`
+
 ## SSH
 
 ### Gen key
