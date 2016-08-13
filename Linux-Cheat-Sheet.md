@@ -50,6 +50,9 @@ ncdu
 df -Th
 ```
 
+### Copy overwrite without confirmation
+`yes | cp -rf xxx yyy`
+
 ### Search a file
 `find / -iname "*name*"`
 
