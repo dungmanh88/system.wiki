@@ -17,6 +17,13 @@ openstack service list
 openstack service show <service-name>
 ```
 
+## Identity
+```
+openstack user list
+openstack role list
+openstack project list
+```
+
 ## Image
 ```
 openstack image list
