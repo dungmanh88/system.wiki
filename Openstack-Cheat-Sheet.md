@@ -28,7 +28,7 @@ openstack project list
 openstack image list
 ```
 
-### Security group list
+## Security group
 ```
 openstack security group list
 ```
