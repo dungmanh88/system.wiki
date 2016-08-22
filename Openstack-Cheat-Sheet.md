@@ -38,6 +38,11 @@ openstack security group list
 openstack keypair list
 ```
 
+## Flavor
+```
+openstack flavor list
+```
+
 ## Network
 ```
 openstack network list
