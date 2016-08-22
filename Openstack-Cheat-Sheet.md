@@ -2,7 +2,6 @@
 ```
 openstack server list
 nova list
-
 ```
 
 ## Subnet
@@ -29,6 +28,11 @@ openstack project list
 openstack image list
 ```
 
+### Security group list
+```
+openstack security group list
+```
+
 ## Key pair
 ```
 openstack keypair list
@@ -37,4 +41,5 @@ openstack keypair list
 ## Network
 ```
 openstack network list
+neutron agent-list
 ```
