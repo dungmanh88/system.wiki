@@ -38,14 +38,26 @@ openstack flavor list
 ```
 
 ## Network
+### Network list
 ```
 openstack network list
 neutron net-list
-neutron agent-list
+```
+
+### Agent list of neutron component
+`neutron agent-list`
+
+### Subnet list
+```
 neutron subnet-list
 neutron subnet-show <subnet-id>
-neutron router-list
-brctl show
+```
+
+### Router list
+`neutron router-list`
+
+### View internal interface of router
+`neutron router-port-list <router name | router id>`
 ```
 
 ## VM Management
