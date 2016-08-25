@@ -48,3 +48,8 @@ openstack flavor list
 openstack network list
 neutron agent-list
 ```
+
+## VM Management
+```
+openstack console url show <instance-name>
+```
