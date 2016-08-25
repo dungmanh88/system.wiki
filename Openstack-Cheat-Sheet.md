@@ -54,13 +54,17 @@ neutron subnet-show <subnet-id>
 ```
 
 ### Router list
-`neutron router-list`
+```
+neutron router-list
+neutron router-show <router name | router id>
+```
 
 ### View internal interface of router
 `neutron router-port-list <router name | router id>`
 
 ### View floating ip list
 `neutron floatingip-list`
+
 
 ## VM Management
 `openstack console url show <instance-name>`
