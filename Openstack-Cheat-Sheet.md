@@ -58,9 +58,6 @@ neutron subnet-show <subnet-id>
 
 ### View internal interface of router
 `neutron router-port-list <router name | router id>`
-```
 
 ## VM Management
-```
-openstack console url show <instance-name>
-```
+`openstack console url show <instance-name>`
