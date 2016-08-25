@@ -65,6 +65,8 @@ neutron router-show <router name | router id>
 ### View floating ip list
 `neutron floatingip-list`
 
+### View bridge
+`brctl show`
 
 ## VM Management
 `openstack console url show <instance-name>`
