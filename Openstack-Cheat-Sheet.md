@@ -68,5 +68,8 @@ neutron router-show <router name | router id>
 ### View bridge
 `brctl show`
 
+### Network namespace list
+`ip netns list`
+
 ## VM Management
 `openstack console url show <instance-name>`
