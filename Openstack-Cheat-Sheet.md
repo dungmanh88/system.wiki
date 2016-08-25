@@ -71,5 +71,8 @@ neutron router-show <router name | router id>
 ### Network namespace list
 `ip netns list`
 
+### Run ip addr list in a specific namespace
+`ip netns exec <netns> ip addr list`
+
 ## VM Management
 `openstack console url show <instance-name>`
