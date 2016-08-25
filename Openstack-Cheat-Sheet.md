@@ -4,12 +4,6 @@ openstack server list
 nova list
 ```
 
-## Subnet
-```
-neutron subnet-list
-neutron subnet-show <subnet-id>
-```
-
 ## Service
 ```
 openstack service list
@@ -47,6 +41,8 @@ openstack flavor list
 ```
 openstack network list
 neutron agent-list
+neutron subnet-list
+neutron subnet-show <subnet-id>
 ```
 
 ## VM Management
