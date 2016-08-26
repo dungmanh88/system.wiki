@@ -74,5 +74,8 @@ neutron router-show <router name | router id>
 ### Run ip addr list in a specific namespace
 `ip netns exec <netns> ip addr list`
 
+### View all ports in neutron
+`neutron port-list`
+
 ## VM Management
 `openstack console url show <instance-name>`
