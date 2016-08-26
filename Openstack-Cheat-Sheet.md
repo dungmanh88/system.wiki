@@ -77,5 +77,8 @@ neutron router-show <router name | router id>
 ### View all ports in neutron
 `neutron port-list`
 
+### View port status
+`neutron port-show <port-id>`
+
 ## VM Management
 `openstack console url show <instance-name>`
