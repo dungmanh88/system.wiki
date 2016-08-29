@@ -44,6 +44,7 @@ openstack flavor list
 openstack network list
 neutron net-list
 neutron net-delete <net id>
+neutron net-show <net id>
 ```
 
 ### Agent list of neutron component
