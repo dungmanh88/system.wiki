@@ -2,6 +2,7 @@
 ```
 openstack server list
 nova list
+nova delete <instance-name>
 ```
 
 ## Service
