@@ -58,13 +58,17 @@ neutron subnet-show <subnet-id>
 ```
 neutron router-list
 neutron router-show <router name | router id>
+neutron router-gateway-clear <router name>
 ```
 
 ### View internal interface of router
 `neutron router-port-list <router name | router id>`
 
 ### View floating ip list
-`neutron floatingip-list`
+```
+neutron floatingip-list
+neutron floatingip-delete <floating-ip>
+```
 
 ### View bridge
 `brctl show`
