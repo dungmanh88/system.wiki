@@ -43,6 +43,7 @@ openstack flavor list
 ```
 openstack network list
 neutron net-list
+neutron net-delete <net id>
 ```
 
 ### Agent list of neutron component
@@ -52,13 +53,16 @@ neutron net-list
 ```
 neutron subnet-list
 neutron subnet-show <subnet-id>
+neutron subnet-delete <subnet-id>
 ```
 
 ### Router list
 ```
 neutron router-list
 neutron router-show <router name | router id>
+neutron router-interface-delete <subnet-id>
 neutron router-gateway-clear <router name>
+neutron router-delete <router name>
 ```
 
 ### View internal interface of router
@@ -80,7 +84,10 @@ neutron floatingip-delete <floating-ip>
 `ip netns exec <netns> ip addr list`
 
 ### View all ports in neutron
-`neutron port-list`
+```
+neutron port-list
+neutron port-delete <port id>
+```
 
 ### View port status
 `neutron port-show <port-id>`
