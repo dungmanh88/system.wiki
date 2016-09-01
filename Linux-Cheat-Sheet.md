@@ -185,4 +185,4 @@ echo -n "Max processes=20:20" > /proc/`pidof <processname>`/limits
 echo -n "Max open files=20:20" > /proc/`pidof <processname>`/limits
 ```
 
-journalctl 
+journalctl -xe 
