@@ -244,6 +244,13 @@ echo -n "Max processes=20:20" > /proc/`pidof <processname>`/limits
 echo -n "Max open files=20:20" > /proc/`pidof <processname>`/limits
 ```
 
+## Log Analysis
+
+### Goaccess
+```
+goaccess -f logstash-tutorial.log -a -o report.html
+Guide: http://kipalog.com/posts/Su-dung-goaccess-de-visualize-access-log-nginx-apache
+```
 ## Others
 ```
 journalctl -xe
