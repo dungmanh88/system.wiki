@@ -42,6 +42,18 @@ rpm -qa
 ### Check DNS 
 `dig @<nameserver> <domainname>`
 
+### Check bandwidth per process
+`nethogs <device>`
+
+### Check traffic by IP, by port, get traffic rate in 2s 10s 40s
+```
+iftop -i <device>
+Use ? to get help
+```
+
+### General statistic
+`ss -s`
+
 ## File system
 
 ### Check disk space
@@ -132,6 +144,9 @@ curl -XPUT web
 ### Check IOPS
 `atop`
 
+### Check Disk IO Per process
+`iotop`
+
 ## Iptables
 
 ### iptables save/restore
@@ -185,4 +200,7 @@ echo -n "Max processes=20:20" > /proc/`pidof <processname>`/limits
 echo -n "Max open files=20:20" > /proc/`pidof <processname>`/limits
 ```
 
-journalctl -xe 
+## Others
+```
+journalctl -xe
+```
