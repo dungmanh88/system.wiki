@@ -164,7 +164,10 @@ Use t or T to go to next page | previous page
 `atop -r y`
 
 ### Read atop in a specific time
-`atop -r 20160905 -b 14:00`
+```
+atop -r 20160905 -b 14:00
+atop -r 20160905 -b 14:00 -e 15:00
+```
 
 ### Read atop binary file
 `atop -r /tmp/atop.raw`
