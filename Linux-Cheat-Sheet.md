@@ -154,7 +154,11 @@ Use ? to get help
 `atop -w /tmp/atop.raw <interval in seconds> <repeat times>`
 
 ### Read atop today
-`atop -r`
+```
+atop -r
+Use b to filter time
+Use t or T to go to next page | previous page 
+```
 
 ### Read atop yesterday
 `atop -r y`
