@@ -27,6 +27,9 @@ rpm -qa
 
 ## Network
 
+### Scan TCP Port
+`telnet <remote ip> <port>`
+
 ### Scan port
 `nmap -n <port> -p <remote_ip>`
 
