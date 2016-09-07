@@ -57,6 +57,9 @@ Use ? to get help
 ### General statistic
 `ss -s`
 
+### Find process by port
+`lsof -i :<port>`
+
 ## File system
 
 ### Check disk space
