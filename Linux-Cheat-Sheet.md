@@ -142,6 +142,32 @@ curl -XGET web
 curl -XPUT web
 ```
 
+## Health Check
+
+### Overall
+```
+atop
+top
+Use ? to get help
+```
+### Use atop for a long time
+`atop -w /tmp/atop.raw <interval in seconds> <repeat times>`
+
+### Read atop today
+`atop -r`
+
+### Read atop yesterday
+`atop -r y`
+
+### Read atop in a specific time
+`atop -r 20160905 -b 14:00`
+
+### Read atop binary file
+`atop -r /tmp/atop.raw`
+
+### Specific PID
+`top -p <pid1, pid2>`
+
 ## IO
 
 ### Check IO latency
