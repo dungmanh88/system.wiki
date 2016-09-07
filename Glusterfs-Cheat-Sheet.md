@@ -1,4 +1,4 @@
-### Vole status
+### Vol status
 `gluster volume status <volname>`
 
 ### Vol type, vol options, brick list
