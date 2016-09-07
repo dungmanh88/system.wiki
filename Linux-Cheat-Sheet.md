@@ -150,8 +150,13 @@ atop
 top
 Use ? to get help
 ```
+
 ### Use atop for a long time
-`atop -w /tmp/atop.raw <interval in seconds> <repeat times>`
+```
+atop -w /tmp/atop.raw <interval in seconds> <repeat times>
+standard file name:
+/var/log/atop/atop_<YYYYMMDD>
+```
 
 ### Read atop today
 ```
