@@ -22,6 +22,7 @@ pgcli postgres
 
 ```
 pgcli -h localhost -p 5432 -U postgres <dbname>
+
 enter password for postgres user to get console
 ```
 
