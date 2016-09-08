@@ -14,8 +14,22 @@ Enter it again:
 Postgresql locks password by default
 ```
 
-## Run pgcli
+## Run pgcli or psql
 ```
 sudo su - postgres
 pgcli postgres
+```
+
+```
+sudo -u postgres psql postgres
+```
+
+## Show database via pgcli
+```
+postgres@(none):postgres> \l
+```
+
+### Show schema via pgcli
+```
+postgres@(none):postgres> \dn
 ```
