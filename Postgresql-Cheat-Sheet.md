@@ -1,6 +1,6 @@
 ## Install
 ```
-apt-get install libpq-dev postgresql
+apt-get install libpq-dev postgresql pgadmin3
 pip install pgcli
 ```
 
