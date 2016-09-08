@@ -24,12 +24,16 @@ pgcli postgres
 sudo -u postgres psql postgres
 ```
 
-## Show database via pgcli
-```
-postgres@(none):postgres> \l
-```
+## Manage with database
 
-### Show schema via pgcli
-```
-postgres@(none):postgres> \dn
-```
+### Show database
+`\l`
+
+### Show schema
+`\dn`
+
+### Show tables
+`\dt`
+
+### Choose database
+`\c <dbname>`
