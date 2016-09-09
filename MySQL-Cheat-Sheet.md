@@ -52,6 +52,9 @@ pt-summary
 pt-mysql-summary --user=root --ask-pass
 mysql> show engine innodb status\G
 mysql> show full processlist\g
+mysql> show global status like '%Threads_running%';
+mysql> show global status like '%Threads_cached%';
+mysql> show global variables like '%read_only%';
 ```
 
 ## Filter output
