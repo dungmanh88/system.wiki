@@ -1,5 +1,8 @@
 ## Dump
 
+### Freeze mysql before dumping
+`mysql -u root -p -Ane "flush tables with read lock; select sleep(86400);"`
+
 ### Dump database
 `mysqldump -u root -p --single-transaction --routines --triggers --events --add-drop-database --add-drop-table --databases <dbname> --master-data=2 --extended-insert --quick --log-error=/tmp/<dbname>.dump.log > /root/<dbname>.dump`
 
