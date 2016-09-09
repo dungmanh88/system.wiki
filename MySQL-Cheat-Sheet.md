@@ -44,3 +44,33 @@ mysql> alter user 'root'@'localhost' identified by 'auth_string';
 or
 mysql> set password for 'root'@'localhost' = password('auth_string');
 ```
+
+## Debug
+```
+tail -f /var/log/mysqld.log
+pt-summary
+pt-mysql-summary --user=root --ask-pass
+mysql> show engine innodb status\G
+mysql> show full processlist\g
+```
+
+## Filter output
+
+### Filter by less
+```
+mysql> pager less
+reference to `which less` on system
+mysql> show engine innodb status\G
+```
+
+### Customize by filtering file
+```
+vi /tmp/filter.sql
+#!/bin/bash
+grep -A 6 -i "BUFFER POOL AND MEMORY"
+```
+```
+mysql> pager /tmp/filter.sql
+reference to /tmp/filter.sql on system
+mysql> show engine innodb status\G
+```
