@@ -34,3 +34,13 @@ mysqldump -u root -p --single-transaction --routines --triggers --events --no-da
 
 ### Change root password
 `mysql_secure_installation`
+
+### Reset root password
+```
+service mysqld start --skip-grant-tables --skip-networking
+mysql
+mysql> flush privileges;
+mysql> alter user 'root'@'localhost' identified by 'auth_string';
+or
+mysql> set password for 'root'@'localhost' = password('auth_string');
+```
