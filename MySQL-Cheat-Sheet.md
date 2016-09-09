@@ -9,6 +9,12 @@
 ### Dump all databases
 `mysqldump -u root -p --single-transaction --routines --triggers --events --add-drop-database --add-drop-table --all-databases --master-data=2 --extended-insert --quick --log-error=/tmp/all.dbs.dump.log > /root/all.dbs.dump`
 
+### Dump all databases exclude something
+```
+list=`mysql -u root -p -Ane "show databases" | grep -Ev "^(Database|mysql|performance_schema|information_schema)$"`
+
+mysqldump -u root -p --single-transaction --routines --triggers --events --add-drop-database --add-drop-table --databases $list --master-data=2 --extended-insert --quick --log-error=/tmp/some.dbs.dump.log > /root/some.dbs.dump
+```
 ### Dump tables in a database
 `mysqldump -u root -p --single-transaction --routines --triggers --events --add-drop-database --add-drop-table <dbname> <tblname1> <tblname2> --master-data=2 --extended-insert --quick --log-error=/tmp/tbls.dump.log > /root/tbls.dump`
 
@@ -17,3 +23,11 @@
 Use --no-data
 mysqldump -u root -p --single-transaction --routines --triggers --events --no-data --master-data=2 --databases <dbname> --extended-insert --quick --log-error=/tmp/<dbname>.nodata.dump.log > /root/<dbname>.nodata.dump
 ```
+
+## User Management
+
+### Set password for current user
+`alter user user() identified by 'auth_string'`
+
+### Get default password in mysql 5.7
+`grep 'temporary password' /var/log/mysqld.log`
