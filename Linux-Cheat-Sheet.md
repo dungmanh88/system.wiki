@@ -25,6 +25,23 @@ rpm -qa
 ### History
 `tail -f /var/log/yum.log`
 
+## User Management
+
+### Get account
+`cat /etc/password | grep "<username>"`
+
+### Lock account
+```
+passwd -l <username>
+usermod -s /sbin/nologin <username>
+```
+
+### Unlock account
+```
+passwd -u <username>
+usermod -s /bin/bash <username>
+```
+
 ## Network
 
 ### Scan TCP Port
