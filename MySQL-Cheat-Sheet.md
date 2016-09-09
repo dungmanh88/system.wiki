@@ -75,3 +75,6 @@ mysql> pager /tmp/filter.sql
 reference to /tmp/filter.sql on system
 mysql> show engine innodb status\G
 ```
+
+### Disable filter
+`mysql> nopager`
