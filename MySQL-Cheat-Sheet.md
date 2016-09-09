@@ -31,3 +31,6 @@ mysqldump -u root -p --single-transaction --routines --triggers --events --no-da
 
 ### Get default password in mysql 5.7
 `grep 'temporary password' /var/log/mysqld.log`
+
+### Change root password
+`mysql_secure_installation`
