@@ -68,6 +68,7 @@ mysql> show engine innodb status\G
 vi /tmp/filter.sql
 #!/bin/bash
 grep -A 6 -i "BUFFER POOL AND MEMORY"
+chown mysql:mysql /tmp/filter.sql && chmod u+x /tmp/filter.sql
 ```
 ```
 mysql> pager /tmp/filter.sql
