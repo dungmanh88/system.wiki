@@ -39,6 +39,6 @@ GRANT EVENT, EXECUTE, REFERENCES, SELECT, SHOW VIEW, TRIGGER ON *.* TO 'fabric_b
 
 **fabric_restore**
 ```
-CREATE USER 'fabric_restore'@'localhost'   IDENTIFIED BY 'secret';
+CREATE USER 'fabric_restore'@'localhost' IDENTIFIED BY 'secret';
 GRANT ALTER, ALTER ROUTINE, CREATE, CREATE ROUTINE, CREATE TABLESPACE, CREATE VIEW, DROP, EVENT, INSERT, LOCK TABLES, REFERENCES, SELECT, SUPER, TRIGGER ON *.* TO 'fabric_restore'@'localhost';
 ```
