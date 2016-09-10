@@ -107,11 +107,9 @@ df -Th
 `grep -r -H "text" /`
 
 ### List file according to time stamp in linux
-
 `ls -Atrl`
 
 ### View access time, modify time, change time of file in linux
-
 `stat <filename>`
 
 ### View .gz
@@ -206,7 +204,7 @@ atop -r 20160905 -b 14:00 -e 15:00
 ### Read atop binary file
 `atop -r /tmp/atop.raw`
 
-### Specific PID
+### top specific PID
 `top -p <pid1, pid2>`
 
 ## IO
