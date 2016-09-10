@@ -4,3 +4,5 @@
 * [MySQL Cheat Sheet](https://github.com/dungmanh88/system/wiki/MySQL-Cheat-Sheet)
 * [Mongo Cheat Sheet](https://github.com/dungmanh88/system/wiki/Mongo-Cheat-Sheet)
 * [Openstack Cheat Sheet](https://github.com/dungmanh88/system/wiki/Openstack-Cheat-Sheet)
+* [Pip Cheat Sheet](https://github.com/dungmanh88/system/wiki/Pip-Cheat-Sheet)
+* [Postgresql Cheat Sheet](https://github.com/dungmanh88/system/wiki/Postgresql-Cheat-Sheet)
