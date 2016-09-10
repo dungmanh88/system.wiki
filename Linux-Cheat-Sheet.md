@@ -272,3 +272,6 @@ Guide: http://kipalog.com/posts/Su-dung-goaccess-de-visualize-access-log-nginx-a
 ```
 journalctl -xe
 ```
+
+### Measure time to complete command
+`time <command>`
