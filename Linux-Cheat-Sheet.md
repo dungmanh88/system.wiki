@@ -24,6 +24,7 @@ rpm -qa
 
 ### List files belong to a package
 `rpm -ql <package name>`
+
 ### Clean cached data
 `yum clean all`
 
