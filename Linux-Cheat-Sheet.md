@@ -19,6 +19,11 @@ rpm -qa
 ### Repo list
 `yum repolist`
 
+### Find package provides a file
+`rpm -qf <file name>`
+
+### List files belong to a package
+`rpm -ql <package name>`
 ### Clean cached data
 `yum clean all`
 
