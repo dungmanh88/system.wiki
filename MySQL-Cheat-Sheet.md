@@ -45,6 +45,20 @@ or
 mysql> set password for 'root'@'localhost' = password('auth_string');
 ```
 
+## Re-initialize mysql datadir
+
+### mysql 5.6 and earlier
+```
+mysql_install_db
+chown -R mysql:mysql /var/lib/mysql
+```
+
+### mysql 5.7 and later
+```
+mysqld --initialize
+chown -R mysql:mysql /var/lib/mysql
+```
+
 ## Debug
 ```
 tail -f /var/log/mysqld.log
