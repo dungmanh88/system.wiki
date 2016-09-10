@@ -25,6 +25,9 @@ rpm -qa
 ### List files belong to a package
 `rpm -ql <package name>`
 
+### Install package
+`rpm -ivh <package name>`
+
 ### Remove package
 `rpm -ev <package name>`
 
