@@ -17,5 +17,5 @@ rpm -ivh mysql-utilities-1.6.4-1.el6.noarch.rpm
 
 #### On backing store server
 ```
-GRANT ALTER, CREATE, CREATE VIEW, DELETE, DROP, EVENT, INDEX, INSERT, REFERENCES, SELECT, UPDATE ON \`mysql_fabric\`.* TO 'fabric_store'@'localhost' IDENTIFIED BY 'secret';
+GRANT ALTER, CREATE, CREATE VIEW, DELETE, DROP, EVENT, INDEX, INSERT, REFERENCES, SELECT, UPDATE ON `mysql_fabric`.* TO 'fabric_store'@'localhost' IDENTIFIED BY 'secret';
 ```
