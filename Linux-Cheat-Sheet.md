@@ -25,6 +25,12 @@ rpm -qa
 ### List files belong to a package
 `rpm -ql <package name>`
 
+### Remove package
+`rpm -ev <package name>`
+
+### Remove package that ignore dependencies
+`rpm -ev --nodeps <package name>`
+
 ### Clean cached data
 `yum clean all`
 
