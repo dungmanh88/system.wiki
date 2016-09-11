@@ -26,21 +26,21 @@ rpm -qa
 `rpm -ql <package name>`
 
 ### Install package
-** Centos **
+**Centos**
 ```
 rpm -ivh <package name>
 yum install <package name>
 ```
-** Ubuntu **
+**Ubuntu**
 `dpkg -i <package name>`
 
 ### Remove package
-** Centos **
+**Centos**
 ```
 rpm -ev <package name>
 yum remove <package name>
 ```
-** Ubuntu **
+**Ubuntu**
 `apt-get autoremove --purge <package name>`
 
 ### Remove package that ignore dependencies
