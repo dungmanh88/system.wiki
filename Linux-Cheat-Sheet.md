@@ -134,6 +134,15 @@ df -Th
 ### View .gz
 `zcat test.example.com_access.log-* | less`
 
+### Compare two files
+`diff <file1> <file2>`
+or
+```
+sum1=`md5sum <file1>`
+sum2=`md5sum <file2>`
+[ "$sum1" == "$sum2" ] && echo "equal" || echo "not equal"
+```
+
 ## Process Management
 
 ### Find D processes
