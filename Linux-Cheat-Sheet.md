@@ -32,7 +32,9 @@ rpm -ivh <package name>
 yum install <package name>
 ```
 **Ubuntu**
-`dpkg -i <package name>`
+```
+dpkg -i <package name>
+```
 
 ### Remove package
 **Centos**
@@ -41,7 +43,9 @@ rpm -ev <package name>
 yum remove <package name>
 ```
 **Ubuntu**
-`apt-get autoremove --purge <package name>`
+```
+apt-get autoremove --purge <package name>
+```
 
 ### Remove package that ignore dependencies
 `rpm -ev --nodeps <package name>`
