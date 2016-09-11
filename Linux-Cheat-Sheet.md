@@ -136,6 +136,7 @@ df -Th
 
 ### Compare two files
 `diff <file1> <file2>`
+
 or
 ```
 sum1=`md5sum <file1>`
