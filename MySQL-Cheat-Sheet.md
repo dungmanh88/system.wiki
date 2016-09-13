@@ -71,6 +71,21 @@ mysql> show global status like '%Threads_cached%';
 mysql> show global variables like '%read_only%';
 ```
 
+## Resolve replication problem
+
+### Skip slave counter
+```
+mysql> stop slave;
+mysql> set global SQL_SLAVE_SKIP_COUNTER = 1;
+mysql> start slave;
+```
+
+### Skip errors
+```
+Enter your config
+slave_skip_errors = <error_id_1>,<error_id_2>
+```
+
 ## Filter output
 
 ### Filter by less
