@@ -26,6 +26,9 @@ mysqldump -u root -p --single-transaction --routines --triggers --events --no-da
 
 ## User Management
 
+### Get user grants
+`pt-show-grants --user=root --ask-pass > mysql.users.clone.sql`
+
 ### Set password for current user
 `alter user user() identified by 'auth_string'`
 
