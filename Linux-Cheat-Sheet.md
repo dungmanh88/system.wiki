@@ -75,6 +75,13 @@ usermod -s /bin/bash <username>
 
 ## Network
 
+### Dump
+```
+tcpdump -i <interface> -s0 -n -tt -w <file>
+tcpdump -i <interface> -s0 -n -tt -w <file> port <port-number>
+tcpdump -i <interface> -s0 -n -tt -w <file> <protocol>
+tcpdump -i <interface> -s0 -n -tt -w <file> <protocol> and port <port-number> and src <src-IP>
+```
 ### Scan TCP Port
 `telnet <remote ip> <port>`
 
