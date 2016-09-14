@@ -151,7 +151,7 @@ sum2=`md5sum <file2> | cut -d " " -f 1`
 [ "$sum1" == "$sum2" ] && echo "equal" || echo "not equal"
 ```
 
-## Filter File
+## File Management
 
 ### Remove duplicated line
 `sort <file-name> | uniq -u`
@@ -164,6 +164,12 @@ sum2=`md5sum <file2> | cut -d " " -f 1`
 
 ### Count line without newline
 `cat <file-name> | strings | wc -l`
+
+### Capture 100 lines in file
+`sed -n '1,100p' filename > output`
+
+### Split file into chunks 50M
+`split -b 50M filename  output`
 
 ## Process Management
 
