@@ -139,8 +139,8 @@ df -Th
 
 or
 ```
-sum1=`md5sum <file1>`
-sum2=`md5sum <file2>`
+sum1=`md5sum <file1> | cut -d " " -f 1`
+sum2=`md5sum <file2> | cut -d " " -f 1`
 [ "$sum1" == "$sum2" ] && echo "equal" || echo "not equal"
 ```
 
