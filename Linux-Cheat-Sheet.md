@@ -144,6 +144,20 @@ sum2=`md5sum <file2>`
 [ "$sum1" == "$sum2" ] && echo "equal" || echo "not equal"
 ```
 
+## Filter File
+
+### Remove duplicated line
+`sort <file-name> | uniq -u`
+
+### Keep one line in duplicated line
+`sort <file-name> | uniq`
+
+### Count line
+`wc -l <file-name>`
+
+### Count line without newline
+`cat <file-name> | strings | wc -l`
+
 ## Process Management
 
 ### Find D processes
