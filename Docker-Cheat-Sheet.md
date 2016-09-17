@@ -6,23 +6,34 @@ yum -y update && curl -fsSL https://get.docker.com/ | sh && systemctl start dock
 ## Get info
 ```
 docker info
-docker --version
-docker images
-docker network list
-docker search <image-name>
+docker version
 ```
 
 ## Work with container
 ```
 docker ps
 docker ps -a
-docker run -d -P <image-name> 
+docker run -d -P --name=<container-name> <image-name> <command>
 docker exec -it <container-name> bash
 docker stop <container-name>
 docker start <container-name>
 docker rm `docker ps -a -q`
+docker rm <container-name or id>
 docker attach <container-name>
-docker logs <container-name>
+docker logs -f <container-name>
+```
+
+## Work with images
+```
+docker images 
+docker rmi <image-name or id>
+docker rmi `docker images -q`
+docker search <image-name>
+```
+
+## Work with network
+```
+docker network list
 ```
 
 ## Uninstall
