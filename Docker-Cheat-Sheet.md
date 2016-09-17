@@ -14,6 +14,7 @@ docker version
 docker ps
 docker ps -a
 docker run -d -P --name=<container-name> <image-name> <command>
+docker run --rm -it --name=<container-name> <image-name> <command>
 docker exec -it <container-name> bash
 docker stop <container-name>
 docker start <container-name>
