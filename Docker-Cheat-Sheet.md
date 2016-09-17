@@ -24,6 +24,7 @@ docker attach <container-name>
 docker logs -f <container-name>
 docker port <container-name> <port>
 docker top <container-name>
+docker inspect <container-name>
 ```
 
 ## Work with images
@@ -39,6 +40,8 @@ docker push <image-name>
 docker pull <image-name>
 docker commit -m <msg> -a <author> <container-name or id> <new-image-name>
 docker tag <container-id> <image with new tag>
+docker history <image-name>
+docker inspect <image-name>
 
 <image-name>:=<account|org>/<project>:<tag>
 ```
