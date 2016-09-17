@@ -22,6 +22,7 @@ docker rm <container-name or id>
 docker attach <container-name>
 docker logs -f <container-name>
 docker port <container-name> <port>
+docker top <container-name>
 ```
 
 ## Work with images
