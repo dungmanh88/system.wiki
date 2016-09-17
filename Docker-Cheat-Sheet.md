@@ -29,6 +29,13 @@ docker images
 docker rmi <image-name or id>
 docker rmi `docker images -q`
 docker search <image-name>
+docker build -t <image-name> .
+docker login
+docker logout
+docker push <image-name>
+docker pull <image-name>
+
+<image-name>:=<account|org>/<project>:<tag>
 ```
 
 ## Work with network
