@@ -26,6 +26,12 @@ mysqldump -u root -p --single-transaction --routines --triggers --events --no-da
 
 ## User Management
 
+### Create account
+```
+mysql> grant index, create temporary tables, create view, show view, create routine, alter routine, trigger, delete, insert, select, update, execute on `test`.* to 'user'@'host' identified by 'auth_string';
+mysql> flush privileges;
+```
+
 ### Get user grants
 `pt-show-grants --user=root --ask-pass > mysql.users.clone.sql`
 
