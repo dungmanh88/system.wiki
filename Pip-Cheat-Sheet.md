@@ -6,3 +6,6 @@
 
 ## Install package via pip
 `pip install --user <package name>`
+
+### Install PIL
+`pip install --user pillow`
