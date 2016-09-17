@@ -47,9 +47,21 @@ docker inspect <image-name>
 <image-name>:=<account|org>/<project>:<tag>
 ```
 
+## Work with volume
+```
+docker volume ls -f dangling=true
+docker volume ls
+docker volume rm <vol-name>
+docker volume rm `docker volume ls -f dangling=true -q`
+```
+
 ## Work with network
 ```
 docker network list
+docker network inspect <network-name>
+docker network disconnect <network-name> <container-name>
+docker network connect <network-name> <container-name>
+docker network create -d bridge my-bridge-network
 ```
 
 ## Uninstall
