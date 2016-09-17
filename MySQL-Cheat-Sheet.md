@@ -113,3 +113,9 @@ mysql> show engine innodb status\G
 
 ### Disable filter
 `mysql> nopager`
+
+## Work with character set and collate
+```
+show collation like 'utf8%';
+select _utf8'ê' collate utf8_unicode_520_ci = _utf8'e' collate utf8_unicode_520_ci as equal;
+```
