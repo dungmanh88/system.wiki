@@ -37,6 +37,8 @@ docker login
 docker logout
 docker push <image-name>
 docker pull <image-name>
+docker commit -m <msg> -a <author> <container-name or id> <new-image-name>
+docker tag <container-id> <image with new tag>
 
 <image-name>:=<account|org>/<project>:<tag>
 ```
