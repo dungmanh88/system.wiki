@@ -56,6 +56,17 @@ apt-get autoremove --purge <package name>
 ### History
 `tail -f /var/log/yum.log`
 
+## Systemctl
+
+### Get all services
+`systemctl list-units --all`
+
+### Get all active services
+`systemctl list-units --all --state=active`
+
+### Get all inactive services
+`systemctl list-units --all --state=inactive`
+
 ## User Management
 
 ### Get account
