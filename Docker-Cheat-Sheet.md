@@ -21,6 +21,7 @@ docker rm `docker ps -a -q`
 docker rm <container-name or id>
 docker attach <container-name>
 docker logs -f <container-name>
+docker port <container-name> <port>
 ```
 
 ## Work with images
