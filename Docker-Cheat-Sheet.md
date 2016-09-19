@@ -81,6 +81,7 @@ find / -iname "*docker*"
 docker node ls
 docker node rm <node id>
 docker node rm --force <node id>
+docker node ps <node id>
 docker node inspect --pretty <node id>
 docker node update --availability drain|active <node id>
 docker swarm init --advertise-addr <cluster manager ip>
