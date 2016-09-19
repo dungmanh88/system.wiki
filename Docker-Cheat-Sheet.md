@@ -91,6 +91,7 @@ docker service create --replicas <replica-count> --name <service-name> <image-na
 docker service ls
 docker service inspect --pretty <service-name>
 docker service ps <service-name>
+docker service scale <service-name>=<replica-count>
 ```
 
 ## Log
