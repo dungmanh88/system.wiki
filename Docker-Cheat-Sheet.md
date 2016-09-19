@@ -89,6 +89,8 @@ docker swarm leave
 docker swarm join --token <token> <cluster manager ip>:2377
 docker service create --replicas <replica-count> --name <service-name> <image-name> <command>
 docker service ls
+docker service inspect --pretty <service-name>
+docker service ps <service-name>
 ```
 
 ## Log
