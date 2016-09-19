@@ -76,5 +76,13 @@ re-check:
 find / -iname "*docker*" 
 ```
 
+## Work with swarm 1.12
+```
+docker node ls
+docker swarm join-token manager
+docker swarm join-token worker
+docker swarm leave
+```
+
 ## Log
 `journalctl -u docker.service | less`
