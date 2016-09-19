@@ -87,7 +87,9 @@ docker node update --availability drain|active <node id>
 docker swarm init --advertise-addr <cluster manager ip>
 docker swarm init --force-new-cluster --advertise-addr <cluster manager ip>
 docker swarm join-token manager
+docker swarm join-token --rotate manager
 docker swarm join-token worker
+docker swarm join-token --rotate worker
 docker swarm leave
 docker swarm join --token <token> <cluster manager ip>:2377
 docker service create --replicas <replica-count> --name <service-name> <image-name> <command>
