@@ -67,6 +67,13 @@ apt-get autoremove --purge <package name>
 ### Get all inactive services
 `systemctl list-units --all --state=inactive`
 
+### View log of systemd service
+```
+journalctl -u <unit name>
+
+For example:
+journalctl -u docker.service
+```
 ## User Management
 
 ### Get account
@@ -346,9 +353,6 @@ goaccess -f logstash-tutorial.log -a -o report.html
 Guide: http://kipalog.com/posts/Su-dung-goaccess-de-visualize-access-log-nginx-apache
 ```
 ## Others
-```
-journalctl -xe
-```
 
 ### Measure time to complete command
 `time <command>`
