@@ -79,9 +79,13 @@ find / -iname "*docker*"
 ## Work with swarm 1.12
 ```
 docker node ls
+docker node rm <node id>
+docker node rm --force <node id>
+docker swarm init --advertise-addr <cluster manager ip>
 docker swarm join-token manager
 docker swarm join-token worker
 docker swarm leave
+docker swarm join --token <token> <cluster manager ip>:2377
 ```
 
 ## Log
