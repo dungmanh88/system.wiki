@@ -75,3 +75,6 @@ rm -rf /var/lib/docker/ && rm -rf /etc/docker && rm -rf /etc/systemd/system/dock
 re-check:
 find / -iname "*docker*" 
 ```
+
+## Log
+`journalctl -u docker.service | less`
