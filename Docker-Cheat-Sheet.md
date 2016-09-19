@@ -96,6 +96,7 @@ docker service inspect --pretty <service-name>
 docker service ps <service-name>
 docker service scale <service-name>=<replica-count>
 docker service rm <service-name>
+docker service update --image <new-image-name> <service-name>
 ```
 
 ## Log
