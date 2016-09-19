@@ -84,6 +84,7 @@ docker node rm --force <node id>
 docker node ps <node id>
 docker node inspect --pretty <node id>
 docker node update --availability drain|active <node id>
+docker node promote|demote <node id 1> <node id 2>
 docker swarm init --advertise-addr <cluster manager ip>
 docker swarm init --force-new-cluster --advertise-addr <cluster manager ip>
 docker swarm join-token manager
