@@ -82,6 +82,7 @@ docker node ls
 docker node rm <node id>
 docker node rm --force <node id>
 docker swarm init --advertise-addr <cluster manager ip>
+docker swarm init --force-new-cluster --advertise-addr <cluster manager ip>
 docker swarm join-token manager
 docker swarm join-token worker
 docker swarm leave
