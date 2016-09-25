@@ -1,4 +1,4 @@
-  * [Table of Contents](#table-of-contents)
+* [Table of Contents](#table-of-contents)
     * [Package Management](#package-management)
       * [Check missing dependencies](#check-missing-dependencies)
       * [List package](#list-package)
