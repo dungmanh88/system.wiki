@@ -1,6 +1,3 @@
-Table of Contents
-=================
-
   * [Table of Contents](#table-of-contents)
     * [Package Management](#package-management)
       * [Check missing dependencies](#check-missing-dependencies)
@@ -101,7 +98,6 @@ Table of Contents
       * [Goaccess](#goaccess)
     * [Others](#others)
       * [Measure time to complete command](#measure-time-to-complete-command)
-
 ## Package Management
 
 ### Check missing dependencies
