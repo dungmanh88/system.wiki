@@ -1,3 +1,25 @@
+* [Table of Contents](#table-of-contents)
+    * [Server Instance](#server-instance)
+    * [Service](#service)
+    * [Identity](#identity)
+    * [Image](#image)
+    * [Security group](#security-group)
+    * [Key pair](#key-pair)
+    * [Flavor](#flavor)
+    * [Network](#network)
+      * [Network list](#network-list)
+      * [Agent list of neutron component](#agent-list-of-neutron-component)
+      * [Subnet list](#subnet-list)
+      * [Router list](#router-list)
+      * [View internal interface of router](#view-internal-interface-of-router)
+      * [View floating ip list](#view-floating-ip-list)
+      * [View bridge](#view-bridge)
+      * [Network namespace list](#network-namespace-list)
+      * [Run ip addr list in a specific namespace](#run-ip-addr-list-in-a-specific-namespace)
+      * [View all ports in neutron](#view-all-ports-in-neutron)
+      * [View port status](#view-port-status)
+    * [VM Management](#vm-management)
+
 ## Server Instance
 ```
 openstack server list
