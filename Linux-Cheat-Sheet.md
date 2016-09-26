@@ -186,6 +186,15 @@ apt-get autoremove --purge <package name>
 ### Check service status
 `systemctl status application.service`
 
+### Mask service
+`systemctl mask application.service`
+
+### Unmask service
+`systemctl unmask application.service`
+
+### Check if service is masked or unmasked
+`systemctl list-unit-files | grep -i application.service`
+
 ### View log of systemd service
 ```
 journalctl -u application.service
