@@ -168,9 +168,27 @@ apt-get autoremove --purge <package name>
 ### Get all inactive services
 `systemctl list-units --all --state=inactive`
 
+### Enable service
+`systemctl enable application.service`
+
+### Disable service
+`systemctl disable application.service
+
+### Check if service is active or inactive
+`systemctl is-active application.service`
+
+### Check if service is enable or disable
+`systemctl is-enabled application.service`
+
+### Check if service is failed or successful
+`systemctl is-failed application.service`
+
+### Check service status
+`systemctl status application.service`
+
 ### View log of systemd service
 ```
-journalctl -u <unit name>
+journalctl -u application.service
 
 For example:
 journalctl -u docker.service
