@@ -261,6 +261,9 @@ Use ? to get help
 ### Find process by port
 `lsof -i :<port>`
 
+### Find ports using by a program
+`netstat -nap | grep -i <processname>`
+
 ## File system
 
 ### Check disk space
