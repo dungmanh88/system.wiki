@@ -431,6 +431,9 @@ iptables-save > /tmp/iptables.rules
 iptables-restore < /tmp/iptables.rules 
 ```
 
+### Make iptables rule persistent
+`iptables-save > /etc/sysconfig/iptables`
+
 ### Remove all iptables rules
 `iptables -F`
 
