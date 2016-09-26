@@ -172,7 +172,7 @@ apt-get autoremove --purge <package name>
 `systemctl enable application.service`
 
 ### Disable service
-`systemctl disable application.service
+`systemctl disable application.service`
 
 ### Check if service is active or inactive
 `systemctl is-active application.service`
