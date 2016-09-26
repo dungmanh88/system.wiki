@@ -68,18 +68,6 @@ mysqld --initialize
 chown -R mysql:mysql /var/lib/mysql
 ```
 
-## Debug
-```
-tail -f /var/log/mysqld.log
-pt-summary
-pt-mysql-summary --user=root --ask-pass
-mysql> show engine innodb status\G
-mysql> show full processlist\g
-mysql> show global status like '%Threads_running%';
-mysql> show global status like '%Threads_cached%';
-mysql> show global variables like '%read_only%';
-```
-
 ## Resolve replication problem
 
 ### Skip slave counter
