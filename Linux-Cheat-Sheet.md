@@ -434,6 +434,20 @@ iptables-restore < /tmp/iptables.rules
 ### Show all iptables rules
 `iptables -L -n -v`
 
+### Restart iptables on Systemd
+`systemctl restart firewalld`
+
+## Ntpd
+
+### Restart ntp.service
+`systemctl restart ntp.service`
+
+### Get list ntp server
+`ntpq -pn`
+
+### Synchronize time
+`ntpd -gq`
+
 ## Environment variables
 
 ### Show all variables
