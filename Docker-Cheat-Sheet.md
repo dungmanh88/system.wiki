@@ -67,6 +67,7 @@ docker network create -d bridge my-bridge-network
 ## Uninstall
 ```
 docker rm -f `docker ps -q -a`
+docker volume rm `docker volume ls -f dangling=true -q`
 systemctl stop docker
 yum list installed | grep -i docker 
 yum -y remove docker-engine.x86_64 docker-engine-selinux
