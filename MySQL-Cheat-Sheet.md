@@ -32,6 +32,11 @@ mysql> grant index, create temporary tables, create view, show view, create rout
 mysql> flush privileges;
 ```
 
+### Revoke grants
+```
+revoke all on `test`.* from 'user'@'host';
+```
+
 ### Get user grants
 `pt-show-grants --user=root --ask-pass > mysql.users.clone.sql`
 
