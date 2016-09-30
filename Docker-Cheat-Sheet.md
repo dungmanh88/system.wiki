@@ -103,5 +103,10 @@ docker service rm <service-name>
 docker service update --image <new-image-name> <service-name>
 ```
 
+## Work with Swarm 1.11.2
+```
+docker -H :4000 ps
+docker -H :4000 info
+```
 ## Log
 `journalctl -u docker.service | less`
