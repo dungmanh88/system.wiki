@@ -266,6 +266,49 @@ Use ? to get help
 
 ## File system
 
+### Format
+```
+mkfs.xfs -f <partition>
+```
+
+### View partition MBR
+```
+fdisk -l
+```
+
+### View partition GPT
+```
+parted -l
+```
+
+### Get all mount
+```
+cat /proc/mounts
+```
+
+### View process make mountpoint is busy
+```
+lsof <mountpoint>
+```
+
+### View automount
+```
+cat /etc/fstab
+```
+
+### View UUID, partition type
+`blkid`
+
+### Get block size
+```
+blockdev --getbsz /dev/sda1
+```
+
+### Get super block
+```
+dumpe2fs /dev/sda6 | grep -i superblock
+```
+
 ### Check disk space
 ```
 ncdu
@@ -321,6 +364,11 @@ sum2=`md5sum <file2> | cut -d " " -f 1`
 `split -b 50M filename  output`
 
 ## Process Management
+
+### Get size of memory page
+```
+getconf PAGE_SIZE
+```
 
 ### Find D processes
 `ps aux | awk '{if ($8 ~ "D") print $0}'`
