@@ -500,7 +500,40 @@ echo -n "Max open files=20:20" > /proc/`pidof <processname>`/limits
 goaccess -f logstash-tutorial.log -a -o report.html
 Guide: http://kipalog.com/posts/Su-dung-goaccess-de-visualize-access-log-nginx-apache
 ```
+
+## Sysctl
+
+### View param
+```
+sysctl -a | grep -i file-max
+sysctl fs.file-max
+```
+
+### Apply param
+`sysctl -p`
+
+## Kernel
+
+### Check Huge Page
+```
+grep -i huge /proc/meminfo
+AnonHugePages:    176128 kB
+HugePages_Total:       0
+HugePages_Free:        0
+HugePages_Rsvd:        0
+HugePages_Surp:        0
+Hugepagesize:       2048 kB
+HugePages_Total = 0 means huge page is not active
+```
+
+### Get Huge page
+`cat /proc/sys/vm/nr_hugepages`
+
+### 
+
 ## Others
 
 ### Measure time to complete command
 `time <command>`
+
+
