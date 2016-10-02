@@ -109,4 +109,7 @@ docker -H :4000 ps
 docker -H :4000 info
 ```
 ## Log
-`journalctl -u docker.service | less`
+```
+journalctl -u docker.service | less
+systemctl status docker.service -l
+```
