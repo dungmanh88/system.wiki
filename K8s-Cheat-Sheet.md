@@ -27,3 +27,12 @@ kubectl describe deployment DEPLOYMENTNAME
 kubectl delete pod DEPLOYMENTNAME
 kubectl apply -f <file.yaml>
 ```
+
+Work with service
+```
+kubectl get services --show-labels
+kubectl get services -l key=value
+kubectl get service SERVICENAME
+kubectl describe service SERVICENAME
+kubectl delete service SERVICENAME
+```
