@@ -6,7 +6,6 @@ kubectl get replicationcontroller
 kubectl get pods
 ```
 
-
 Work with pods
 ```
 kubectl get pods --show-labels
@@ -16,4 +15,15 @@ kubectl get pod PODNAME -o wide
 kubectl get pods
 kubectl delete pod PODNAME
 kubectl describe pod PODNAME
+```
+
+Work with deployment
+```
+kubectl get deployments --show-labels
+kubectl get deployments -l key=value
+kubectl get deployment DEPLOYMENTNAME
+kubectl get deployments
+kubectl describe deployment DEPLOYMENTNAME
+kubectl delete pod DEPLOYMENTNAME
+kubectl apply -f <file.yaml>
 ```
