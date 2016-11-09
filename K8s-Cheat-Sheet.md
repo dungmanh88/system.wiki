@@ -26,6 +26,7 @@ kubectl get deployments
 kubectl describe deployment DEPLOYMENTNAME
 kubectl delete pod DEPLOYMENTNAME
 kubectl apply -f <file.yaml>
+kubectl scale --replicas=<number> -f <file.yaml>
 ```
 
 Work with service
