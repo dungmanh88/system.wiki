@@ -41,4 +41,5 @@ kubectl get services -l key=value
 kubectl get service SERVICENAME
 kubectl describe service SERVICENAME
 kubectl delete service SERVICENAME
+kubectl edit service SERVICENAME
 ```
