@@ -29,8 +29,9 @@ kubectl get deployments -l key=value
 kubectl get deployment DEPLOYMENTNAME
 kubectl get deployments
 kubectl describe deployment DEPLOYMENTNAME
-kubectl delete pod DEPLOYMENTNAME
+kubectl delete deployment DEPLOYMENTNAME
 kubectl apply -f <file.yaml>
+kubectl edit deployments DEPLOYMENTNAME
 kubectl scale --replicas=<number> -f <file.yaml>
 ```
 
