@@ -6,6 +6,11 @@ kubectl get replicationcontroller
 kubectl get pods
 ```
 
+Work with nodes
+```
+kubectl get nodes
+```
+
 Work with pods
 ```
 kubectl get pods --show-labels
