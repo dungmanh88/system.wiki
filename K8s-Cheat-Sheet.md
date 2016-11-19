@@ -22,6 +22,7 @@ kubectl delete pod PODNAME
 kubectl describe pod PODNAME
 kubectl exec PODNAME -it -- sh
 kubectl exec PODNAME -- COMMAND
+kubectl logs -f PODNAME
 ```
 
 Work with deployment
