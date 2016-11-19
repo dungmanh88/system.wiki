@@ -1,3 +1,5 @@
+http://kubernetes.io/docs/user-guide/kubectl-cheatsheet/
+
 Kube Controller
 ```
 kubectl create -f <file.yaml> --record
