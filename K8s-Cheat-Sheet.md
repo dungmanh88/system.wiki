@@ -20,6 +20,8 @@ kubectl get pod PODNAME -o wide
 kubectl get pods
 kubectl delete pod PODNAME
 kubectl describe pod PODNAME
+kubectl exec PODNAME -it -- sh
+kubectl exec PODNAME -- COMMAND
 ```
 
 Work with deployment
