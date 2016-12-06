@@ -22,7 +22,8 @@ kubectl get pod PODNAME -o wide
 kubectl get pods
 kubectl delete pod PODNAME
 kubectl describe pod PODNAME
-kubectl exec PODNAME -it -- sh
+kubectl edit pod PODNAME
+kubectl exec -it PODNAME sh|bash|ash
 kubectl exec PODNAME -- COMMAND
 kubectl logs -f PODNAME
 ```
@@ -49,7 +50,3 @@ kubectl describe service SERVICENAME
 kubectl delete service SERVICENAME
 kubectl edit service SERVICENAME
 ```
-
-Work with exec pod
-```
-kubectl exec -it PODNAME sh|bash|ash
