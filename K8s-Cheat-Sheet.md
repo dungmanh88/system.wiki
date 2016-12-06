@@ -49,3 +49,7 @@ kubectl describe service SERVICENAME
 kubectl delete service SERVICENAME
 kubectl edit service SERVICENAME
 ```
+
+Work with exec pod
+```
+kubectl exec -it PODNAME sh|bash|ash
